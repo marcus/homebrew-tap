@@ -1,8 +1,8 @@
 class Tasks < Formula
   desc "Local-first GTD task system for human and AI co-working"
   homepage "https://github.com/marcus/tasks"
-  url "https://github.com/marcus/tasks/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "6b377976d8e953066fc420179e6875f4ab02eb5272f0ce49ae6a866b8f683cf9"
+  url "https://github.com/marcus/tasks/archive/refs/tags/v1.20.1.tar.gz"
+  sha256 "9e975af737ed2b38056b2391ccfa01970bf070dda00259056c0979ce2fbfd731"
   license "MIT"
   head "https://github.com/marcus/tasks.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Tasks < Formula
     ldflags = [
       "-s",
       "-w",
-      "-X github.com/marcus/tasks/internal/buildinfo.Version=v1.20.0",
+      "-X github.com/marcus/tasks/internal/buildinfo.Version=v1.20.1",
       "-X github.com/marcus/tasks/internal/buildinfo.Commit=homebrew",
     ].join(" ")
     system "go", "build", *std_go_args(output: bin/"tasks", ldflags:), "./cmd/tasks"
@@ -21,8 +21,8 @@ class Tasks < Formula
   end
 
   test do
-    assert_match "tasks v1.20.0 (homebrew)", shell_output("#{bin}/tasks --version")
-    assert_match "tasks-api v1.20.0 (homebrew)", shell_output("#{bin}/tasks-api --version")
-    assert_match "tasks-tui v1.20.0 (homebrew)", shell_output("#{bin}/tasks-tui --version")
+    assert_match "tasks v1.20.1 (homebrew)", shell_output("#{bin}/tasks --version")
+    assert_match "tasks-api v1.20.1 (homebrew)", shell_output("#{bin}/tasks-api --version")
+    assert_match "tasks-tui v1.20.1 (homebrew)", shell_output("#{bin}/tasks-tui --version")
   end
 end
