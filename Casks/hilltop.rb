@@ -1,8 +1,8 @@
 cask "hilltop" do
-  version "0.6.0"
-  sha256 "91cfc1081d51af17f99e04d4202e0f79fa7f1f5576955db7e0f610bd31f6d5fa"
+  version "0.6.1"
+  sha256 "67cdf022aaebe6500f17b293a84a3973e3b51027b9fca002815d5dc252fa449a"
 
-  url "https://github.com/marcus/hilltop/releases/download/v0.6.0/Hilltop-0.6.0-macos-arm64.zip"
+  url "https://github.com/marcus/hilltop/releases/download/v0.6.1/Hilltop-0.6.1-macos-arm64.zip"
   name "Hilltop"
   desc "Private conversations between people and project agents"
   homepage "https://hilltop.opentangle.com/"
