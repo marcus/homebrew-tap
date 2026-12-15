@@ -1,8 +1,8 @@
 class Tasks < Formula
   desc "Local-first GTD task system for human and AI co-working"
   homepage "https://github.com/marcus/tasks"
-  url "https://github.com/marcus/tasks/archive/refs/tags/v1.27.0.tar.gz"
-  sha256 "6dd16aef011f26a3bfd0de5f1e720ca11e3ee8a3a48b80fceb4c703a87f05af7"
+  url "https://github.com/marcus/tasks/archive/refs/tags/v1.27.1.tar.gz"
+  sha256 "844f23b8f117a7192d8d98e73ee4c33f330679fddf11438a9d4d1ffb6593b7de"
   license "MIT"
   head "https://github.com/marcus/tasks.git", branch: "main"
 
@@ -10,7 +10,7 @@ class Tasks < Formula
 
   def install
     # A --HEAD build is main, not the release above: it says so, with its commit.
-    stamp, commit = build.head? ? ["HEAD", version.to_s.delete_prefix("HEAD-")] : ["v1.27.0", "homebrew"]
+    stamp, commit = build.head? ? ["HEAD", version.to_s.delete_prefix("HEAD-")] : ["v1.27.1", "homebrew"]
     ldflags = [
       "-s",
       "-w",
@@ -24,7 +24,7 @@ class Tasks < Formula
 
   test do
     %w[tasks tasks-api tasks-tui].each do |command|
-      expected = version.head? ? /^#{command} HEAD \(\h+\)$/ : "#{command} v1.27.0 (homebrew)"
+      expected = version.head? ? /^#{command} HEAD \(\h+\)$/ : "#{command} v1.27.1 (homebrew)"
       assert_match expected, shell_output("#{bin}/#{command} --version")
     end
   end
