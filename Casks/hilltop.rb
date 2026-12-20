@@ -1,10 +1,10 @@
 cask "hilltop" do
-  version "0.15.0"
-  sha256 "379515f780f9f5ca80ac2eab214a86242ff902a1656d43613945e294ba7c4c14"
+  version "0.15.1"
+  sha256 "f4665c9cc0e1c0ae624eda94a75e2a9afabaf163b8238ca77c943434cc9890d3"
 
-  url "https://github.com/marcus/hilltop/releases/download/v0.15.0/Hilltop-0.15.0-macos-arm64.zip"
+  url "https://github.com/marcus/hilltop/releases/download/v0.15.1/Hilltop-0.15.1-macos-arm64.zip"
   name "Hilltop"
-  desc "Private conversations between people and project agents"
+  desc "Chat for people and their agents"
   homepage "https://hilltop.opentangle.com/"
 
   # Hilltop updates itself, with or without Homebrew.
