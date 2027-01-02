@@ -1,8 +1,8 @@
 class Sidecar < Formula
   desc "A TUI dashboard for AI coding agents"
   homepage "https://github.com/marcus/sidecar"
-  url "https://github.com/marcus/sidecar/archive/refs/tags/v1.18.0.tar.gz"
-  sha256 "aa66fb601e3b31db9db4af900e249713cc37fe9e6e132dbe78de2637fbd04267"
+  url "https://github.com/marcus/sidecar/archive/refs/tags/v1.19.0.tar.gz"
+  sha256 "376874bee207d7f4cad95dece78ad7df7af31ba32b55cc2ac027e131a2ac8a22"
   license "MIT"
   head "https://github.com/marcus/sidecar.git", branch: "main"
 
